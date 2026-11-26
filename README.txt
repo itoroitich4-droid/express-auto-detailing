@@ -1,0 +1,1 @@
+Express Auto Detailing Care Centre website\n\nFiles:\n- index.html: structure/content\n- css/style.css: all styling\n- js/script.js: navigation and WhatsApp enquiry form\n\nOpen index.html in a browser. The page uses Google Fonts and Unsplash images online.\n
